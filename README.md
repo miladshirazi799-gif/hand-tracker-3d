@@ -3,31 +3,8 @@ hand tracker and drawer
 AirCanvas Studio — AI Hand Tracking & Air Drawing
 A real-time computer vision desktop application built with Python, OpenCV, MediaPipe Tasks, NumPy, and PySide6. Track your hand through a webcam and draw smoothly on a persistent virtual canvas using natural mid-air gestures—no mouse, stylus, or touchscreen required.
 
-Features
-Real-Time 21-Landmark Hand Tracking
-Powered by MediaPipe Tasks HandLandmarker in low-latency VIDEO mode.
-Supports both left and right hands with handedness detection and confidence display.
-Adaptive One-Euro Filter finger smoothing for jitter-free curves without lag.
-Graceful temporary hand-loss handling with a configurable grace period.
-Optional crisp 21-landmark skeleton overlay.
-Intuitive Air-Drawing Gestures
-Index finger only: Draw smoothly on the persistent canvas (quadratic Bezier stroke smoothing).
-Index + middle fingers raised: Enter Selection Mode (hover cursor & target Air HUD controls without drawing).
-Thumb + index finger pinch: Click and select tools/colors on the floating Air HUD bar.
-Closed fist: Immediately stop drawing.
-Full Drawing Engine
-Curated studio color palette + custom RGB color picker.
-Adjustable brush thickness (slider, quick presets, and air-pinch Size - / Size +).
-True alpha Eraser tool over live video.
-Persistent BGRA canvas with Undo / Redo history (up to 30 steps) and Clear Canvas.
-Save as PNG with White, Transparent, Dark, or Live Camera Composite backgrounds.
-Modern Studio Desktop Interface (PySide6)
-Dedicated background QThread camera/tracking pipeline—the UI stays responsive at 30–60 FPS.
-Live telemetry bar: hand tracking status, active gesture badge, real-time FPS, latency, and resolution.
-Multiple view modes: Live Overlay, Clean Canvas (with floating PiP webcam preview), and Split View.
-Camera device scanner, resolution switcher, mirror toggle, and clean hardware resource release on exit.
-Project Architecture
-.
+
+
 ├── main.py                     # Application entry point
 ├── config.py                   # Centralized settings, palette, thresholds
 ├── requirements.txt            # Python dependencies
